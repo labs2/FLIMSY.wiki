@@ -1,0 +1,1 @@
+O FLiMSy é um middleware funcional feito em Scala cujo arquitetura foi feita utilizando os broker remoting patterns. O FLiMSy foi construído como parte do trabalho apresentado ao Programa de Pós-graduação em Ciência da Computação do Centro de Informática da Universidade Federal de Pernambuco como requisito parcial para obtenção do grau de Mestre em Ciência da Computação.
